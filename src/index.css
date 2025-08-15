@@ -1,13 +1,50 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.raleway-ralaqueijo {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.poppins-poo{
+  font-family: "Poppins", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--fonte-principal);
+}:root{
+  --azul-escuro:#041833;
+  --azul-claro:#0B1D3E;
+  --cor-fonte-principal:#041833;
+  --cor-fonte-post:#444;
+  --branco:#fff;
+  --fonte-principal:'raleway-ralaqueijo', sans-serif;
+  --fonte-secundaria:'poppins-poo', sans-serif;
+}
+#root{
+  display: grid;
+  grid-template-rows:auto 1fr auto; 
+  grid-template-columns:minmax(0, 1fr);
+}
+a, button, input, textarea{
+  font: inherit;
+  color: inherit;
+}
+button{
+  background-color: transparent;
+}
+a{
+  text-decoration: none;
+}
+li{
+  list-style: none;
+}
+h1,h2,h3{
+  font-weight: 700;
+  line-height: 5rem;
 }

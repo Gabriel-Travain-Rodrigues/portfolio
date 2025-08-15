@@ -1,0 +1,8 @@
+.link{
+    font-size: 1.25rem;
+    color: var(--cor-fonte-principal);
+    line-height: 1.5rem;
+}
+.linkdestacado{
+    text-decoration: underline;
+}
